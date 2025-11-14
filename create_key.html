@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание API ключа</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        .info {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        .key {
+            background: #f5f5f5;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+        a {
+            color: #2196F3;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Создание API ключа</h1>
+        
+        <div class="info">
+            <p><strong>Инструкция:</strong></p>
+            <ol>
+                <li>Откройте файл <code>create_api_key.php</code> через веб-сервер</li>
+                <li>Или выполните SQL скрипт <code>create_api_key.sql</code> в MySQL</li>
+            </ol>
+        </div>
+
+        <h2>Способ 1: Через PHP скрипт (рекомендуется)</h2>
+        <p>Откройте в браузере:</p>
+        <div class="key">
+            <a href="create_api_key.php" target="_blank">create_api_key.php</a>
+        </div>
+
+        <h2>Способ 2: Через SQL</h2>
+        <p>Выполните в MySQL:</p>
+        <div class="key">
+            <code>source create_api_key.sql</code>
+        </div>
+        <p>Или откройте файл <code>create_api_key.sql</code> и выполните его содержимое в MySQL клиенте.</p>
+
+        <h2>Тестовый API ключ</h2>
+        <p>После создания ключа используйте:</p>
+        <div class="key">
+            <strong>test_key_12345</strong>
+        </div>
+        <p>В заголовке запроса: <code>Api: test_key_12345</code></p>
+    </div>
+</body>
+</html>
+

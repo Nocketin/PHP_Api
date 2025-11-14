@@ -1,0 +1,10 @@
+DirectoryIndex index.php
+ErrorDocument 404 /404.json
+ErrorDocument 405 /404.json
+
+RewriteEngine On
+
+RewriteCond %{SCRIPT_FILENAME} !-d
+RewriteCond %{SCRIPT_FILENAME} !-f
+
+RewriteRule ^api/options(/\d*)?$ ./index.php [QSA,L]
